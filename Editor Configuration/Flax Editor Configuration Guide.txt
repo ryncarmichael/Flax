@@ -134,16 +134,14 @@ sys
 xch
 yld
 
-
 Compiler Directives:
 -------------------------------------------------------------
+@fn
 @report
 @include
-@enableTestCode
 @suppressWarnings
 @fileIOPath
 @includePath
-@fn
 
 
 Registers:
@@ -163,6 +161,10 @@ Following is the list of constants defined in the Flax language.
 true
 false
 pi
+db
+dw
+dd
+file
 flag
 value
 debugEnabled
@@ -174,6 +176,8 @@ autoUpperCaseEnabled
 sysPerformance
 irqPerformance
 autoPauseTime
+columnCount
+rowCount
 extendedKeyCodesEnabled
 floatingPointPrecision
 hltPollingTime
@@ -191,13 +195,20 @@ createFile
 purgeFile
 resetPointer
 fileExists
+fileSize
+isValidName
+fileInUse
+compile
+runtime
+full
+minimal
 deleteFile
 timerTimeNow
 timerTimeSince
 clearScreen
 clearLine
 clearHistory
-setRowCount
+setSize
 cursorScreenHome
 cursorLineHome
 cursorUp
