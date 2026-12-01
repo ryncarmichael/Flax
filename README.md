@@ -9,7 +9,7 @@
 </div>
 
 ## About
-Flax is a general-purpose, high-speed assembly language compiler and runtime, designed for safely teaching low-level programming concepts.
+Flax is a general-purpose, high-speed assembly language compiler and runtime, originally designed for safely teaching low-level programming concepts.
 
 Even though Flax is the latest incarnation of what was and has been developed in-house over many years and is still fit for its original purpose, Flax's new design makes it ideal for use outside of the education space as well.
 
