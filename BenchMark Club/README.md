@@ -18,8 +18,9 @@ Hopefully we can get a real competition started.  **Email** your results to **[T
 | 4 | Buildy | 470685573.76296 | MacBook Pro, i7 Quad Core, 16GB | Sequoia 15.8.3 | Beta 1.8 |
 | 5 | Buildy | 462606478.29775 | MacBook Pro, i7 Quad Core, 16GB | Sequoia 15.8.2 | Beta 1.7 |
 | 6 | Naénig | 430538523.52756 | AMD Ryzen 5 3600, 64GB | Fedora Linux 45 7.2.15 | Beta 1.7 |
-| 7 | SlowPoke | 299509835.38496 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | Beta 1.8 |
-| 8 | SlowPoke | 284469662.42174 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | Beta 1.7 |
+| 7 | SlowPoke | 304673746.84904 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | RC1 (Development Build |
+| 8 | SlowPoke | 299509835.38496 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | Beta 1.8 |
+| 9 | SlowPoke | 284469662.42174 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | Beta 1.7 |
 
 (IPS) Instructions Per Second.
 
