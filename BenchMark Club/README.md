@@ -12,13 +12,13 @@ Hopefully we can get a real competition started.  **Email** your results to **[T
 
 | **Rank** | **Nick Name** | **Average IPS** | **Machine Specifications** | **OS** | **Flax Version** |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Ryn | 777072319.32816 | Mac Studio, M1 Max, 32GB | Golden Gate 27.2.1 | RC1 (Development Build |
+| 1 | Ryn | 777072319.32816 | Mac Studio, M1 Max, 32GB | Golden Gate 27.2.1 | RC1 |
 | 2 | Ryn | 610749752.31367 | Mac Studio, M1 Max, 32GB | Golden Gate 27.2.1 | Beta 1.9 |
 | 3 | Ryn | 606556217.18477 |  Mac Studio, M1 Max, 32GB | Golden Gate 27.2 | Beta 1.7 | 
 | 4 | Buildy | 470685573.76296 | MacBook Pro, i7 Quad Core, 16GB | Sequoia 15.8.3 | Beta 1.8 |
 | 5 | Buildy | 462606478.29775 | MacBook Pro, i7 Quad Core, 16GB | Sequoia 15.8.2 | Beta 1.7 |
 | 6 | Naénig | 430538523.52756 | AMD Ryzen 5 3600, 64GB | Fedora Linux 45 7.2.15 | Beta 1.7 |
-| 7 | SlowPoke | 304673746.84904 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | RC1 (Development Build |
+| 7 | SlowPoke | 304673746.84904 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | RC1 |
 | 8 | SlowPoke | 299509835.38496 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | Beta 1.8 |
 | 9 | SlowPoke | 284469662.42174 | VirtualBox Intel i7-3820QM x 4, 8GB | Ubuntu 26.04.1 LTS | Beta 1.7 |
 
