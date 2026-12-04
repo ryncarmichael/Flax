@@ -208,7 +208,7 @@ timerTimeSince
 clearScreen
 clearLine
 clearHistory
-setSize
+resize
 cursorScreenHome
 cursorLineHome
 cursorUp
