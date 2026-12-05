@@ -1,15 +1,11 @@
 ;Flax Colors and Cursor Example
+@report compile, full
+
 _start:
 	lda true
 	sys flag, debugEnabled
 	sys flag, autoPauseEnabled
-	
-	lda 100 ;Set very slow performance
-	sys value, sysPerformance
-	
-	lda 35	;Set longer pause time
-	sys value, autoPauseTime
-	
+	sys flag, autoUpperCaseEnabled
 	out terminal, cursorHide
 	
 mainLoop:
@@ -52,14 +48,18 @@ mainLoop:
 
 	;Handle KeyCodes
 	in
+	jz mainLoop ;No key has been pressed
+
 	sta keyCode
 	
 	cmp 32		;Space
 	jsrz clear
+	jz mainLoop
 	
-	lda keyCode	;Upcase A
-	cmp 65
+	lda keyCode	;Upcase H
+	cmp 72
 	jsrz hlt
+	jz mainLoop
 	
 
 	lda keyCode	;Escape
@@ -71,7 +71,6 @@ mainLoop:
 	brk
 
 hlt:
-	jsr clear
 	hlt
 	rts
 

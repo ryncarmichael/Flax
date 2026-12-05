@@ -2,12 +2,17 @@
 ;This demo use UTF charcaters to draw the fractal, with the correct
 ;line spacing set in your terminals configuration you can draw seamless
 ;graphical images.
-;Requires Flax Beta 1.7 or later.
+;Requires Flax RC1 or later.
 _start:
-	lda height
-	out terminal, setRowCount
+	lda 30
+	sys value, rowCount
+	out terminal, resize
+
+	lda true
 	out terminal, cursorHide
 	out terminal, styleBold
+
+	lda height
 	stc
 	
 yloop:

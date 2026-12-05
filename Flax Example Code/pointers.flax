@@ -1,8 +1,7 @@
 ;Variable keySet modification with pointers
-;Requires Flax Beta 1.8 or later
+;Requires Flax Beta 1.9 or later
 @report compile, full
 @fileIOPath "files"
-@includePath "includes"
 _start:
 	lda true
 	sys flag, debugEnabled
