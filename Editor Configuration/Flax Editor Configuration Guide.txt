@@ -141,7 +141,7 @@ Compiler Directives:
 @include
 @suppressWarnings
 @fileIOPath
-@includePath
+@resourcePath
 
 
 Registers:
