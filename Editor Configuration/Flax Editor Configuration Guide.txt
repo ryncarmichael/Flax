@@ -173,6 +173,7 @@ autoPauseEnabled
 autoLineFeedEnabled
 autoSpaceEnabled
 autoUpperCaseEnabled
+useResourcePathEnabled
 sysPerformance
 irqPerformance
 autoPauseTime
