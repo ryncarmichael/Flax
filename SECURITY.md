@@ -12,7 +12,8 @@ official release builds will be maintained where applicable.
 
 | Version | Supported          |
 | :---: | :---: |
-| Beta 1.9 | :white_check_mark: |
+| Release Candidate 1 | :white_check_mark: |
+| Beta 1.9 |:X: |
 | Beta 1.9e | :x: |
 | Beta 1.8 | :x: |
 | Beta 1.7 | :x: |
