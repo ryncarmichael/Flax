@@ -6,7 +6,7 @@ The latest build of Flax is always the recommended place to start should you hav
 
 Once past the release candidate stage, official releases will be maintained where applicable as long as any issue found does not rely on a later feature.
 
-New features, though, will only be available in the latest build and will never be retrofitted into prior supported version(s).
+New features, though, will only be available in the latest build and will never be retrofit into prior supported version(s).
 
 | Version | Supported          |
 | :--- | :---: |
@@ -29,6 +29,6 @@ If a security issue is found, it will be fixed and addressed in the latest relea
 
 During development, it is not possible to retrofit fixes and changes in betas or release candidates.  
 
-As Flax is an evolving language, early builds will in most cases not contain the full feature set of the latest version.
+As Flax is an evolving language, earler builds will in most cases not contain the full feature set of the latest version.
 
 Please log any issues through the issue tracking system. 
