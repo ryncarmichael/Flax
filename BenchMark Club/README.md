@@ -12,7 +12,7 @@ Hopefully we can get a real competition started.  **Email** your results to **[T
 
 | **Rank** | **Nick Name** | **Average IPS** | **Machine Specifications** | **OS** | **Flax Version** |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Ryn | 778260061.81493 | Mac Studio, M1 Max, 32GB | Golden Gate 27.2.1 | RC1 |
+| 1 | Ryn | 778763155.78221 | Mac Studio, M1 Max, 32GB | Golden Gate 27.2.1 | RC1 |
 | 2 | Ryn | 610653639.91910 | Mac Studio, M1 Max, 32GB | Golden Gate 27.2.1 | Beta 1.9 |
 | 3 | Ryn | 606556217.18477 |  Mac Studio, M1 Max, 32GB | Golden Gate 27.2 | Beta 1.7 | 
 | 4 | Buildy | 470685573.76296 | MacBook Pro, i7 Quad Core, 16GB | Sequoia 15.8.3 | Beta 1.8 |
@@ -25,6 +25,6 @@ Hopefully we can get a real competition started.  **Email** your results to **[T
 
 ## Pole Position
 
-<img width="1280" height="903" alt="performance" src="https://github.com/user-attachments/assets/b028a2d5-a091-446e-8ada-76a74c97fdaf" />
+<img width="1280" height="903" alt="performance" src="https://github.com/user-attachments/assets/affa82e6-c1a3-400d-aad2-9512f0e708e0" />
 
 Submit your own score for a chance to be featured here.
