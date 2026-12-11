@@ -10,7 +10,7 @@ The macOS Automator application, though simple, is extremely useful and turns Fl
 
 Although we don't support Windows directly, it may be possible to run Flax within the Windows Subsystem for Linux (WSL), which is something we'd love someone familiar with that technology to try and document the process.  Flax requires a UNIX style terminal which Windows does not directly support, but with (WSL) it may.
 
-So, as you can see, even withot access to modify the underlying code, there are still many ways to contribute.
+So, as you can see, even without access to modify the underlying code, there are still many ways to contribute.
 
 If you're interested in getting involved, even in the smallest way then you can [Email The Team](mailto:theflaxproject@icloud.com) with your ideas.
 
