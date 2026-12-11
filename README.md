@@ -82,7 +82,8 @@ Want to have your own performance score featured here? Then check out the ['Benc
 
 ## Screen Shots
 
-<img width="1280" height="826" alt="Screenshot 2026-11-24 at 9 33 34 am" src="https://github.com/user-attachments/assets/fc1f6584-e9ed-4993-93f5-58caa2ebec52" />
+<img width="1280" height="827" alt="Screenshot 2026-12-11 at 11 21 55 am" src="https://github.com/user-attachments/assets/ff189bd9-325d-4e68-9a7d-608aebeaa2d8" />
+
 
 
 
