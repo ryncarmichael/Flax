@@ -1,5 +1,6 @@
 ;This program demonstrates the include system.
 ;Requires Flax (RC1 or later)
+@report compile, full
 @resourcePath "resources"
 _start:
 

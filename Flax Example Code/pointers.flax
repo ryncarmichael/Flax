@@ -1,5 +1,5 @@
 ;Variable keySet modification with pointers
-;Requires Flax Beta 1.9 or later
+;Requires Flax RC3 or later
 @report compile, full
 @fileIOPath "files"
 _start:
@@ -22,8 +22,11 @@ _start:
 	sta r0
 	jsr copyFileName
 	
+	lda #var ;Place the alternate fileName in B
+	xch b
+	
 	lda #data
-	out memBlock <- "fileName:var"
+	out memBlock
 	
 	popa
 	rts

@@ -20,4 +20,4 @@ endLoop:
 	
 	brk
 
-file fileVar, "test.txt" 
+file fileVar, "test.txt"

@@ -19,7 +19,7 @@ _start:
 	jsrz notExists ;Check for 0 if file doesn't exist
 	jz end ;No point doing anything else if file doesn't exist
 
-	;lda #testFile ;Comment out these lines to stop the file being open to force an error
+	;lda #testFile ;Comment out these lines to open the file to force an error
 	;in fileIO, openFile
 
 	lda #testFile
