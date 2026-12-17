@@ -1,4 +1,4 @@
-;Variable keySet modification with pointers
+;Variable modification with pointers
 ;Requires Flax RC3 or later
 @report compile, full
 @fileIOPath "files"
