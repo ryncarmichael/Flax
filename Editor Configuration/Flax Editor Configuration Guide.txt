@@ -88,10 +88,8 @@ Following is the list of reserved words used in the Flax language.
 
 abs
 add
-bell
 brk
 cmp
-csp
 dec
 div
 gt
@@ -179,7 +177,6 @@ irqPerformance
 autoPauseTime
 columnCount
 rowCount
-extendedKeyCodesEnabled
 floatingPointPrecision
 hltPollingTime
 divideByZeroErrorEnabled
@@ -193,7 +190,6 @@ openFile
 closeFile
 appendFile
 createFile
-purgeFile
 resetPointer
 fileExists
 fileSize
