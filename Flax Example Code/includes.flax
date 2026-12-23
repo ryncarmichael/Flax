@@ -8,6 +8,8 @@ _start:
 	;Print the message below and the debug display
 	@include "includeCode.flax"
 
+	@include "includeCode.flax" ;To check that duplicates are being ignored
+
 	brk
 
 db message, "Hi! I'm being printed with code from an include file!"

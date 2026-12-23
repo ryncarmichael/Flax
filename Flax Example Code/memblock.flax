@@ -17,8 +17,8 @@ _start:
 	lda #otherFileName ;Override the filename to load the values into altMemBlock
 	xch b
 
-	lda #altMemBlock ;Load the data but check the B register for a valid filename 
-	in memBlock 
+	lda #altMemBlock ;Load the data but check the B register from a valid filename 
+	in memBlock, true 
 	
 	brk ;Make sure we end the program before over running the subroutine
 

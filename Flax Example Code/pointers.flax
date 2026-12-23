@@ -26,7 +26,7 @@ _start:
 	xch b
 	
 	lda #data
-	out memBlock
+	out memBlock, true
 	
 	popa
 	rts

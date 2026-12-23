@@ -1,4 +1,6 @@
 ;Hello, Flax World! - Pointer Example
+@report compile, full
+
 _start:
 
 	lda true
