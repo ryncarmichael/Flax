@@ -35,12 +35,7 @@ notExpired:
 	cmp 27	;Escape Key
 	jsrz exit
 	jz mainLoop
-
-	lda keyCode
-	cmp 66 ;B Key
-	jsrz playBell
-	jz mainLoop
-			
+		
 	lda keyCode
 	cmp 73	;I key
 	jsrz softIrq
@@ -55,17 +50,13 @@ notExpired:
 ;Catch line	
 	brk
 
-playBell:
-	bell
-	rts
-
-forceYield: ;Force a yield phase on Y key press
+forceYield:
 	pusha
 	yld
 	popa
 	rts
 	
-softIrq: ;Trigger an IRQ on I key press
+softIrq:
 	pusha
 	irq
 	popa

@@ -27,12 +27,12 @@ _start:
 
 	lda #testFile
 	in fileIO, fileExists	;Check if the file still exists
-	jsrz fileDeleted ;Would return 1 if file still exists looking for a zero result
+	jsrz DeletedFile ;Would return 1 if file still exists looking for a zero result
 	
 end:
 	brk
 
-fileDeleted:
+DeletedFile:
 	pusha
 	out fileDeletedMsg
 	popa

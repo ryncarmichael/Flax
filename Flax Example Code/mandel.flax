@@ -120,8 +120,9 @@ yloop:
 					
 	pop c
 lp yloop
-				
-	hlt ;Wait for a keypress before exit.
+	
+	;Wait for a keypress before exit.			
+	hlt
 
 exit:
 	out terminal, cursorShow

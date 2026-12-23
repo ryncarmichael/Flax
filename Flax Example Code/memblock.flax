@@ -6,7 +6,7 @@
 @fileIOPath "files" 
 
 _start:
-	lda true
+	lda true 
 	sys flag, debugEnabled
 
 	jsr fillMemBlock ;Fill the origional memory block with some values
@@ -20,7 +20,9 @@ _start:
 	lda #altMemBlock ;Load the data but check the B register from a valid filename 
 	in memBlock, true 
 	
-	brk ;Make sure we end the program before over running the subroutine
+	nop
+	
+	brk
 
 
 fillMemBlock:

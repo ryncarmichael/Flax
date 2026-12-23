@@ -36,7 +36,9 @@ exit:
 	lda 10 ;Add a final line feed
 	out
 	brk
-	rts ;This is redundant but good practise
+	
+	;This is redundant but good practise
+	rts
 	
 ;Setup the environment
 setup:

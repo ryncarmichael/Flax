@@ -11,7 +11,9 @@ _start:
 	lda 9600 ;This is the UTF value for a graphic sharacter
 loop:
 	out utf ;Check and convert the value and output the UTF glyph
-	inc ;Increment the UTF code in the A register
+	
+	;Increment the UTF code in the A register
+	inc
 	out terminal, cursorRight
 	
 	lp loop
