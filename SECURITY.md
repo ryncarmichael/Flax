@@ -10,7 +10,8 @@ New features, though, will only be available in the latest build and will never 
 
 | Version | Supported          |
 | :--- | :---: |
-| Release Candidate 2 | :white_check_mark: |
+| Release Candidate 3 | :white_check_mark: |
+| Release Candidate 2 | :x: |
 | Release Candidate 1a | :x: |
 | Release Candidate 1 | :x: |
 | Beta 1.9 | :x: |
