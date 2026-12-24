@@ -57,7 +57,7 @@ This doesn't mean that any of the prior versions were bad; at the time they were
  
 - **What operating systems does Flax support?**
 
-   Previous versions of Flax have been macOS only; however, moving forward, from Beta 1.7 onward, Flax will also be available on Linux with amd64 and arm64 builds.
+  Previous versions of Flax were macOS only; however, moving forward, Flax will also be available on Linux with amd64 and arm64 builds.
 
 - **Could Flax be used maliciously?**
 
