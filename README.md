@@ -3,7 +3,7 @@
 <div align="center">
 
 | Download | Documentation | YouTube | Want to Help? | Tasks |
-| :---: | :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: |
 | [Releases](https://github.com/ryncarmichael/Flax/releases) | [Knowledge Base](https://github.com/ryncarmichael/Flax/wiki)  | [Official Channel](https://www.youtube.com/@TheFlaxProject) | [Email The Team](mailto:theflaxproject@icloud.com) | [Open Tasks](https://github.com/ryncarmichael/Flax/issues) |
 
 </div>
