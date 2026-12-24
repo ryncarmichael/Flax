@@ -20,9 +20,7 @@ _start:
 	lda #altMemBlock ;Load the data but check the B register from a valid filename 
 	in memBlock, true 
 	
-	nop
-	
-	brk
+	brk ;Make sure we end the program before over running the subroutine
 
 
 fillMemBlock:
