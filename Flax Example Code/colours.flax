@@ -3,9 +3,9 @@
 
 _start:
 	lda true
-	sys flag, debugEnabled
-	sys flag, autoPauseEnabled
-	sys flag, autoUpperCaseEnabled
+	stb debugEnabled
+	stb autoPauseEnabled
+	stb autoUpperCaseEnabled
 	out terminal, cursorHide
 	
 mainLoop:

@@ -12,7 +12,6 @@ _start:
 loop:
 	out utf ;Check and convert the value and output the UTF glyph
 	
-	
 	inc ;Increment the UTF code in the A register
 	out terminal, cursorRight
 	
