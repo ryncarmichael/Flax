@@ -1,4 +1,4 @@
-;Hello, Flax World! - Pointer Example
+;Hello, Flax World!
 @report compile, full
 
 _start:
@@ -6,8 +6,6 @@ _start:
 	lda true
 	sys flag, debugEnabled
 
-	len myMsg
-	sta c
 
 mainLoop:
 	lda myMsg, b
@@ -16,7 +14,7 @@ mainLoop:
 	lda b
 	inc
 	sta b
-	lp mainLoop
+	jp mainLoop
 
 end:
 	brk
