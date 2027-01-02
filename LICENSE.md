@@ -1,7 +1,7 @@
 # Flax Language, Compiler and Runtime : Non-Commercial License
-## Version 1.0 — 2026
+## Version 1.0 — 2026 - 2027
 
-Copyright (c) 2026 The Flax Project
+Copyright (c) 2026 - 2027 The Flax Project
 
 ## 1. Grant of License
 
